@@ -6,7 +6,7 @@ The `index.ts` file represents the general entry point into the program. It sets
 
 Finally we setup an Interval every minute to potentially remove messages from events that were due 6 hours or more.
 
-## General Handler System
+# General Handler System
 To classificate functions we follow the Handler system. Every in it self capsulated code can be expressed as a handler. Handlers are classes that get initialized by its constructor. Consider setting global variables to give access to these handlers in other files.
 These handlers are created with the following scopes:
 |Name|Description|Dependencies from other handlers|
