@@ -1,4 +1,4 @@
-To use the bot you need to go through the [Deployment](https://github.com/scorixear/SUNSignupBot/wiki/Deployment-Setup) process and making sure the [Permission Setup](t) was correctly executed.
+To use the bot you need to go through the [Deployment](https://github.com/scorixear/SUNSignupBot/wiki/Deployment-Setup) process and making sure the [Permission Setup](https://github.com/scorixear/SUNSignupBot/wiki/Permissions-Setup) was correctly executed.
 
 After starting the Bot it will have deployed four commands for usage with the /command syntax.
 There is no Bot-Channel setup implemented so you might want to restrict the Bots access to specific channels.
