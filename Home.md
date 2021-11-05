@@ -7,4 +7,4 @@ Usage of this bot is explained [here](https://github.com/scorixear/SUNSignupBot/
 
 Deployment is explained [here](https://github.com/scorixear/SUNSignupBot/wiki/Deployment-Setup).
 
-Development is explained [here](t).
+Development is explained [here](https://github.com/scorixear/SUNSignupBot/wiki/Development).
