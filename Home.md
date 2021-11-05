@@ -5,6 +5,6 @@ There is no Docker release, CI/CD or other release options included.
 
 Usage of this bot is explained [here](https://github.com/scorixear/SUNSignupBot/wiki/Bot-Usage).
 
-Deployment is explained [here](tt).
+Deployment is explained [here](https://github.com/scorixear/SUNSignupBot/wiki/Deployment-Setup).
 
 Development is explained [here](t).
